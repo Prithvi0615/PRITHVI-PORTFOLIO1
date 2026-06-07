@@ -1,0 +1,20 @@
+# Ignore all node_modules in monorepo
+node_modules/
+**/node_modules/
+
+# Ignore local caches and system files
+.cache/
+.local/
+.git/
+.vercel/
+.tsbuildinfo
+**/*.tsbuildinfo
+
+# Ignore build outputs
+dist/
+**/dist/
+out-tsc/
+
+# Ignore environment files
+.env
+.env.*
